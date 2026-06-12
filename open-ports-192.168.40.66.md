@@ -17,4 +17,4 @@ Both ports respond with `HTTP/1.1 426 Upgrade Required`, indicating the server e
 
 ## Scan Method
 
-Used `nc` (netcat) with `-z` (zero-I/O mode) and 1-second timeout across ports 1–1024 and a set of common higher ports.
+Used `nc` (netcat) with `-z` (zero-I/O mode) and 1-second timeout across **all 65535 ports** (via `xargs -P 500` for parallel scanning).
